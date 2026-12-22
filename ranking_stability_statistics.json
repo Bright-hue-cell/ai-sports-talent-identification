@@ -1,0 +1,32 @@
+{
+  "n_seeds": 30,
+  "configuration": {
+    "random_forest_trees": 80,
+    "min_samples_leaf": 4,
+    "training_profiles": 3000,
+    "test_profiles": 1200,
+    "imputation": "training-fitted median imputation",
+    "higher_access_missingness": 0.1,
+    "lower_access_missingness": 0.45,
+    "top_k_fraction": 0.2
+  },
+  "spearman_lower_minus_higher": {
+    "mean_difference": -0.12071791942079395,
+    "95ci": [
+      -0.12440988774110726,
+      -0.11702595110048064
+    ],
+    "t": -66.87377726877212,
+    "p": 2.5116441960369314e-33
+  },
+  "top20_flip_lower_minus_higher": {
+    "mean_difference": 0.18761497908609562,
+    "95ci": [
+      0.1702763273331806,
+      0.20495363083901064
+    ],
+    "t": 22.13065479387568,
+    "p": 1.0383625761929185e-19
+  },
+  "interpretation_note": "All values are conditional on this synthetic generator and simulation configuration; groups are random data-access labels, not real demographic groups."
+}
