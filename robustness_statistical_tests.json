@@ -1,0 +1,64 @@
+{
+  "n_seeds": 30,
+  "rf_mae_increase_higher_access": [
+    0.5719188669999019,
+    0.5387486273476264,
+    0.6050891066521774
+  ],
+  "rf_mae_increase_lower_access": [
+    2.6524641098466417,
+    2.59302780813573,
+    2.7119004115575533
+  ],
+  "paired_test_mae_increase_lower_minus_higher": {
+    "mean_paired_difference_a_minus_b": 2.08054524284674,
+    "95ci_low": 2.0235166290812083,
+    "95ci_high": 2.1375738566122715,
+    "t_statistic": 74.61504885886232,
+    "p_value": 1.0669425074026775e-34
+  },
+  "paired_test_rf_minus_ridge_mae_increase_lower_access": {
+    "mean_paired_difference_a_minus_b": 0.061337639417261294,
+    "95ci_low": 0.039581103440251675,
+    "95ci_high": 0.08309417539427091,
+    "t_statistic": 5.766063055589092,
+    "p_value": 3.0316453102965972e-06
+  },
+  "paired_test_median_minus_knn_mae_lower_access": {
+    "mean_paired_difference_a_minus_b": 0.4875774291394413,
+    "95ci_low": 0.4371561380960814,
+    "95ci_high": 0.5379987201828011,
+    "t_statistic": 19.777514424477783,
+    "p_value": 2.222807810948102e-18
+  },
+  "Higher data access_mae_missing_mean_ci": [
+    3.2371949550717005,
+    3.195692067431463,
+    3.278697842711938
+  ],
+  "Higher data access_selection_rate_missing_mean_ci": [
+    0.16845921461770702,
+    0.16324199548346938,
+    0.17367643375194466
+  ],
+  "Lower data access_mae_missing_mean_ci": [
+    5.30225401878239,
+    5.235554253288377,
+    5.368953784276403
+  ],
+  "Lower data access_selection_rate_missing_mean_ci": [
+    0.0804978159016007,
+    0.07501883568890381,
+    0.08597679611429758
+  ],
+  "perturbation_prediction_shift_mean_ci": [
+    5.381028398043194,
+    5.271085907617455,
+    5.490970888468932
+  ],
+  "perturbation_flip_rate_mean_ci": [
+    0.15416666666666667,
+    0.1435827242498138,
+    0.16475060908351954
+  ]
+}

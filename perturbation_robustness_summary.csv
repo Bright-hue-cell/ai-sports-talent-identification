@@ -1,0 +1,3 @@
+,mean,std
+mean_abs_prediction_shift_perturbed,5.381028398043194,0.2944313968170299
+top20_flip_rate_perturbed,0.15416666666666667,0.028344318357331557
